@@ -1,0 +1,40 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+
+# Android
+android/.gradle/
+android/app/debug/
+android/app/profile/
+android/app/release/
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Runner.xcworkspace
+ios/Runner.xcodeproj/project.xcworkspace
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# Mac/Windows/Linux
+.DS_Store
+Thumbs.db
+*.swp
+
+# Env / secrets
+.env
+*.json
+
+# Logs
+*.log
+
